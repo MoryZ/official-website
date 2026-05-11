@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>诗词文韵 | 领略中华传统文化之美</title>
+    <meta name="description" content="诗词文韵小程序，涵盖唐诗、宋词、元曲，通过精美界面与互动功能，助您轻松诵读经典。">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Ma+Shan+Zheng&display=swap">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        :root { --main-bg: #fdfcf8; }
+        body { font-family: 'Noto Serif SC', serif; background-color: var(--main-bg); }
+        .font-calligraphy { font-family: 'Ma Shan Zheng', cursive; }
+        .ink-fade { background: linear-gradient(to bottom, rgba(253,252,248,0), rgba(240,235,210,0.5)); }
+        .qr-card { transition: transform 0.3s ease, shadow 0.3s ease; }
+        .qr-card:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="text-slate-900 leading-relaxed">
+
+    <!-- 顶部导航 -->
+    <nav class="fixed w-full z-50 backdrop-blur-md bg-white/70 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- 1. Logo 位置 (PNG) -->
+                <img src="assets/logo.png" alt="诗词文韵 Logo" class="h-10 w-auto object-contain">
+                <span class="text-xl font-bold tracking-tighter text-slate-800">诗词文韵</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="features.html" class="hover:text-emerald-700 transition">功能详情</a>
+                <a href="index.html#qr-section" class="hover:text-emerald-700 transition">立即体验</a>
+                <a href="about.html" class="hover:text-emerald-700 transition">关于我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-40 pb-20 px-6 overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="text-emerald-800 font-medium mb-4 tracking-[0.5em] uppercase text-sm">传承经典 · 润泽心田</div>
+            <h1 class="text-6xl md:text-8xl font-calligraphy text-slate-800 mb-8 opacity-90">
+                腹有诗书气自华
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-600 mb-12 font-light italic">
+                “诗词文韵，带你领略大唐风华与宋韵雅致。”
+            </p>
+            <a href="#qr-section" class="inline-flex items-center bg-emerald-800 text-white px-10 py-4 rounded-full shadow-lg hover:bg-emerald-900 transition">
+                <i data-lucide="qr-code" class="mr-2 w-5 h-5"></i> 立即扫码体验
+            </a>
+        </div>
+        <!-- 装饰背景 -->
+        <div class="absolute top-20 right-[-10%] w-96 h-96 bg-emerald-50 rounded-full blur-3xl opacity-40"></div>
+    </header>
+
+    <!-- 核心转化区 (二维码展示) -->
+    <section id="qr-section" class="py-24 ink-fade">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-16 italic text-slate-700">扫码开启诗意之旅</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- 2. 小程序码 (JPG) -->
+                <div class="qr-card bg-white p-10 rounded-3xl shadow-xl border border-slate-50">
+                    <h3 class="text-2xl font-bold mb-6 text-emerald-800 tracking-tight">诗词文韵小程序</h3>
+                    <div class="w-64 h-64 mx-auto mb-6 p-2 bg-white border border-slate-100 rounded-xl shadow-inner">
+                        <img src="assets/qrcode/mini_program.jpg" alt="诗词文韵小程序码" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-slate-500">微信扫一扫，即刻吟诵经典</p>
+                </div>
+                <!-- 3. 公众号二维码 (JPG) -->
+                <div class="qr-card bg-white p-10 rounded-3xl shadow-xl border border-slate-50">
+                    <h3 class="text-2xl font-bold mb-6 text-slate-800 tracking-tight">官方公众号</h3>
+                    <div class="w-64 h-64 mx-auto mb-6 p-2 bg-white border border-slate-100 rounded-xl shadow-inner">
+                        <img src="assets/qrcode/official_account.jpg" alt="公众号二维码" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-slate-500">长按识别关注，接收每日诗词精选</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="about" class="py-12 border-t border-slate-100 text-center">
+        <div class="mb-6 flex justify-center space-x-4 opacity-50">
+            <i data-lucide="feather" class="w-5 h-5"></i>
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <i data-lucide="music" class="w-5 h-5"></i>
+        </div>
+        <p class="text-slate-400 text-sm italic">“诗者，志之所之也。”</p>
+        <a href="privacy.html" class="hover:text-emerald-800 transition underline underline-offset-4">隐私保护指引</a>
+        <div class="mt-4 text-slate-300 text-xs">
+            © 2026 诗词文韵 版权所有 | <a href="#" class="hover:underline">沪ICP备XXXXXXXX号</a>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

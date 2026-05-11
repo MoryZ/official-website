@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 | 诗词文韵</title>
+    <meta name="description" content="诗词文韵的诞生故事——一个程序员为语文老师妻子打造的教学辅助工具。">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Ma+Shan+Zheng&display=swap">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { --main-bg: #fdfcf8; }
+        body { font-family: 'Noto Serif SC', serif; background-color: var(--main-bg); }
+        .font-calligraphy { font-family: 'Ma Shan Zheng', cursive; }
+        .divider-brush {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #065f46, transparent);
+            opacity: 0.3;
+        }
+        .timeline-dot::before {
+            content: '';
+            display: block;
+            width: 10px;
+            height: 10px;
+            border-radius: 9999px;
+            background-color: #065f46;
+            position: absolute;
+            left: -5px;
+            top: 6px;
+        }
+    </style>
+</head>
+<body class="text-slate-900 leading-relaxed">
+
+    <!-- 顶部导航（与 index.html 完全一致） -->
+    <nav class="fixed w-full z-50 backdrop-blur-md bg-white/70 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="assets/logo.png" alt="诗词文韵 Logo" class="h-10 w-auto object-contain">
+                <span class="text-xl font-bold tracking-tighter text-slate-800">诗词文韵</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="index.html#features" class="hover:text-emerald-700 transition">核心功能</a>
+                <a href="index.html#qr-section" class="hover:text-emerald-700 transition">立即体验</a>
+                <a href="about.html" class="hover:text-emerald-700 transition font-bold text-emerald-800">关于我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面 Hero -->
+    <header class="pt-40 pb-16 px-6 text-center relative overflow-hidden">
+        <div class="absolute top-20 left-[-8%] w-80 h-80 bg-emerald-50 rounded-full blur-3xl opacity-50"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+            <div class="text-emerald-800 font-medium mb-4 tracking-[0.5em] uppercase text-sm">初心 · 故事 · 使命</div>
+            <h1 class="text-5xl md:text-6xl font-calligraphy text-slate-800 mb-6 opacity-90">关于我们</h1>
+            <p class="text-lg text-slate-500 italic">"因爱而生，为传承而行。"</p>
+        </div>
+    </header>
+
+    <!-- 正文：单栏布局 -->
+    <main class="max-w-2xl mx-auto px-6 pb-24 space-y-20">
+
+        <!-- 一、诞生故事 -->
+        <section>
+            <h2 class="text-2xl font-bold text-emerald-800 mb-6 flex items-center gap-3">
+                <i data-lucide="heart" class="w-6 h-6 text-emerald-700"></i>
+                诗词文韵的诞生
+            </h2>
+            <div class="divider-brush mb-8"></div>
+            <div class="space-y-5 text-slate-700 text-[1.05rem] leading-8">
+                <p>
+                    这一切，源于一次饭后的闲聊。
+                </p>
+                <p>
+                    我的妻子是一位初中语文老师。每到古诗词单元，她总要花费大量时间在网上东拼西凑——找朗读音频、核对注释、制作课件。有一天她叹了口气说："要是有个地方能把这些都整合在一起就好了。"
+                </p>
+                <p>
+                    我是一名后端程序员，平日里与数据库和接口打交道，对古典文学只是一知半解。但那句话，像一颗种子落进了心里。
+                </p>
+                <p>
+                    于是，在无数个下班后的深夜，我开始学习微信小程序开发，研究诗词数据库，一行行地码出了<strong class="text-emerald-800">「诗词文韵」</strong>的第一个版本。第一次让妻子在课堂上试用时，她笑着说："学生们比平时安静多了。"——那一刻，所有的疲惫都值得。
+                </p>
+                <p>
+                    从一个人的课堂，到更多人的屏幕，诗词文韵就这样，悄悄生长起来。
+                </p>
+            </div>
+        </section>
+
+        <!-- 二、品牌使命 -->
+        <section>
+            <h2 class="text-2xl font-bold text-emerald-800 mb-6 flex items-center gap-3">
+                <i data-lucide="compass" class="w-6 h-6 text-emerald-700"></i>
+                品牌使命
+            </h2>
+            <div class="divider-brush mb-8"></div>
+
+            <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-8 mb-8">
+                <p class="text-emerald-900 text-xl font-calligraphy leading-9 text-center">
+                    让每一个人都能轻松走进古典诗词，<br>
+                    在方寸屏幕间，感受千年文脉的温度。
+                </p>
+            </div>
+
+            <div class="space-y-6 relative border-l-2 border-emerald-100 pl-8">
+
+                <div class="relative timeline-dot">
+                    <h3 class="font-bold text-slate-800 mb-1">降低门槛，让经典可亲</h3>
+                    <p class="text-slate-600 text-sm leading-7">
+                        精炼的注释、地道的朗读、清晰的赏析，帮助学生和诗词爱好者跨越文言的距离，真正读懂每一首诗。
+                    </p>
+                </div>
+
+                <div class="relative timeline-dot">
+                    <h3 class="font-bold text-slate-800 mb-1">服务教学，赋能一线老师</h3>
+                    <p class="text-slate-600 text-sm leading-7">
+                        以教师的真实需求为出发点，持续打磨课堂辅助功能，让语文老师能把更多精力放在启迪学生上，而不是繁琐的备课搜集。
+                    </p>
+                </div>
+
+                <div class="relative timeline-dot">
+                    <h3 class="font-bold text-slate-800 mb-1">传承文化，守护汉字之美</h3>
+                    <p class="text-slate-600 text-sm leading-7">
+                        在数字化浪潮中，用现代技术守护古典文学的尊严与温润，让唐风宋韵在每一代人心中延续。
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 三、关于作者 -->
+        <section>
+            <h2 class="text-2xl font-bold text-emerald-800 mb-6 flex items-center gap-3">
+                <i data-lucide="user" class="w-6 h-6 text-emerald-700"></i>
+                关于作者
+            </h2>
+            <div class="divider-brush mb-8"></div>
+            <div class="flex items-start gap-6">
+                <div class="shrink-0 w-16 h-16 rounded-full bg-emerald-100 flex items-center justify-center">
+                    <img src="assets/logo.png" alt="诗词文韵 Logo" class="w-10 h-10 object-contain">
+                </div>
+                <div class="text-slate-700 text-[1.05rem] leading-8 space-y-3">
+                    <p>
+                        独立开发者，后端工程师出身，热爱用代码解决生活中真实的问题。「诗词文韵」是我的第一个个人项目，也是目前投入情感最深的一个。
+                    </p>
+                    <p>
+                        感谢妻子给了我做这件事的理由，也感谢每一位扫码使用的用户——你们的每一次点击，都是对这份初心最好的回应。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚（与 index.html 完全一致） -->
+    <footer class="py-12 border-t border-slate-100 text-center">
+        <div class="mb-6 flex justify-center space-x-4 opacity-50">
+            <i data-lucide="feather" class="w-5 h-5"></i>
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <i data-lucide="music" class="w-5 h-5"></i>
+        </div>
+        <p class="text-slate-400 text-sm italic">"诗者，志之所之也。"</p>
+        <div class="mt-4 text-slate-300 text-xs">
+            © 2026 诗词文韵 版权所有 | <a href="#" class="hover:underline">沪ICP备XXXXXXXX号</a>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

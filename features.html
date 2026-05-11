@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>核心功能 | 诗词文韵</title>
+    <meta name="description" content="诗词文韵三大核心功能：海量诗库检索、精美卡片生成、公众号每日精选。">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Ma+Shan+Zheng&display=swap">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root { --main-bg: #fdfcf8; }
+        body { font-family: 'Noto Serif SC', serif; background-color: var(--main-bg); }
+        .font-calligraphy { font-family: 'Ma Shan Zheng', cursive; }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px -12px rgba(6, 95, 70, 0.12);
+        }
+        .divider-brush {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #065f46, transparent);
+            opacity: 0.25;
+        }
+    </style>
+</head>
+<body class="text-slate-900 leading-relaxed">
+
+    <!-- 顶部导航 -->
+    <nav class="fixed w-full z-50 backdrop-blur-md bg-white/70 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="assets/logo.png" alt="诗词文韵 Logo" class="h-10 w-auto object-contain">
+                <span class="text-xl font-bold tracking-tighter text-slate-800">诗词文韵</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="features.html" class="hover:text-emerald-700 transition font-bold text-emerald-800">核心功能</a>
+                <a href="index.html#qr-section" class="hover:text-emerald-700 transition">立即体验</a>
+                <a href="about.html" class="hover:text-emerald-700 transition">关于我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="pt-40 pb-16 px-6 text-center relative overflow-hidden">
+        <div class="absolute top-16 right-[-6%] w-96 h-96 bg-emerald-50 rounded-full blur-3xl opacity-50"></div>
+        <div class="absolute bottom-0 left-[-6%] w-72 h-72 bg-amber-50 rounded-full blur-3xl opacity-40"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+            <div class="text-emerald-800 font-medium mb-4 tracking-[0.5em] uppercase text-sm">功能 · 体验 · 传承</div>
+            <h1 class="text-5xl md:text-6xl font-calligraphy text-slate-800 mb-6 opacity-90">核心功能</h1>
+            <p class="text-lg text-slate-500 italic">"工欲善其事，必先利其器。"</p>
+        </div>
+    </header>
+
+    <!-- 功能列表 -->
+    <main class="max-w-4xl mx-auto px-6 pb-8 space-y-10">
+
+        <!-- 功能一：海量诗库检索 -->
+        <div class="feature-card bg-white rounded-3xl border border-slate-100 shadow-md overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <!-- 图标区 -->
+                <div class="md:w-56 shrink-0 bg-emerald-800 flex items-center justify-center py-12 px-8">
+                    <i data-lucide="search" class="w-16 h-16 text-white/90"></i>
+                </div>
+                <!-- 内容区 -->
+                <div class="flex-1 p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-xs font-medium tracking-widest text-emerald-700 uppercase bg-emerald-50 px-3 py-1 rounded-full">功能一</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-800 mb-4">海量诗库检索</h2>
+                    <div class="divider-brush mb-5"></div>
+                    <p class="text-slate-600 leading-8 mb-5">
+                        收录唐诗、宋词、元曲及历代名篇逾万首，支持按<strong class="text-emerald-800">标题、作者、朝代、关键词</strong>多维度秒速检索。无论是课前备课还是临时查阅，一键即得，不再为翻书耗时烦恼。
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>原文、注释、译文一页呈现</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>收藏夹随手标记，课堂调取零等待</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>内置标准朗读音频，辅助正音</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 功能二：精美卡片生成 -->
+        <div class="feature-card bg-white rounded-3xl border border-slate-100 shadow-md overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <!-- 图标区 -->
+                <div class="md:w-56 shrink-0 bg-slate-800 flex items-center justify-center py-12 px-8">
+                    <i data-lucide="image" class="w-16 h-16 text-white/90"></i>
+                </div>
+                <!-- 内容区 -->
+                <div class="flex-1 p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-xs font-medium tracking-widest text-slate-600 uppercase bg-slate-50 px-3 py-1 rounded-full">功能二</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-800 mb-4">精美卡片生成</h2>
+                    <div class="divider-brush mb-5"></div>
+                    <p class="text-slate-600 leading-8 mb-5">
+                        选定任意一首诗词，一键生成配有<strong class="text-emerald-800">古风插画、书法字体</strong>的精美分享卡片。多款主题模板可切换，适合课堂展示、朋友圈分享或班级文化墙张贴，让诗词以最美的姿态走入日常。
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>多款古风主题，风格各异</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>保存至相册，一步完成</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>适配课件与打印尺寸</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 功能三：公众号每日精选 -->
+        <div class="feature-card bg-white rounded-3xl border border-slate-100 shadow-md overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <!-- 图标区 -->
+                <div class="md:w-56 shrink-0 bg-emerald-700 flex items-center justify-center py-12 px-8">
+                    <i data-lucide="rss" class="w-16 h-16 text-white/90"></i>
+                </div>
+                <!-- 内容区 -->
+                <div class="flex-1 p-8 md:p-10">
+                    <div class="flex items-center gap-3 mb-3">
+                        <span class="text-xs font-medium tracking-widest text-emerald-700 uppercase bg-emerald-50 px-3 py-1 rounded-full">功能三</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-slate-800 mb-4">公众号每日精选</h2>
+                    <div class="divider-brush mb-5"></div>
+                    <p class="text-slate-600 leading-8 mb-5">
+                        关注「诗词文韵」公众号，每天清晨推送一首<strong class="text-emerald-800">应时应景的经典诗词</strong>，附带深度赏析与写作背景。积少成多，日日精进，让诗词成为生活的底色而非考前突击的任务。
+                    </p>
+                    <ul class="space-y-2 text-sm text-slate-500">
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>每日定时推送，节气主题特辑</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>深度赏析，挖掘诗词背后的历史与情感</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600 shrink-0"></i>可直接转发至班级群，开启晨读</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- CTA：扫码体验 -->
+    <section class="py-20 px-6 text-center">
+        <div class="max-w-lg mx-auto bg-emerald-800 rounded-3xl px-10 py-14 shadow-2xl shadow-emerald-900/20 relative overflow-hidden">
+            <!-- 装饰圆 -->
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-emerald-700 rounded-full opacity-40"></div>
+            <div class="absolute -bottom-8 -left-8 w-32 h-32 bg-emerald-900 rounded-full opacity-30"></div>
+            <div class="relative z-10">
+                <p class="text-emerald-200 text-sm tracking-widest mb-4 uppercase">立即开始</p>
+                <h2 class="text-3xl font-calligraphy text-white mb-4">亲身体验诗词文韵</h2>
+                <p class="text-emerald-200/80 text-sm mb-8 leading-7">
+                    扫描小程序码，所有功能免费畅用。<br>让古典诗词在你的掌心焕发新生。
+                </p>
+                <a href="index.html#qr-section"
+                   class="inline-flex items-center bg-white text-emerald-800 font-bold px-10 py-4 rounded-full shadow-lg hover:bg-emerald-50 transition text-base">
+                    <i data-lucide="qr-code" class="mr-2 w-5 h-5"></i>
+                    扫码体验
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="py-12 border-t border-slate-100 text-center">
+        <div class="mb-6 flex justify-center space-x-4 opacity-50">
+            <i data-lucide="feather" class="w-5 h-5"></i>
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+            <i data-lucide="music" class="w-5 h-5"></i>
+        </div>
+        <p class="text-slate-400 text-sm italic">"诗者，志之所之也。"</p>
+        <div class="mt-4 text-slate-300 text-xs">
+            © 2026 诗词文韵 版权所有 | <a href="#" class="hover:underline">沪ICP备XXXXXXXX号</a>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
